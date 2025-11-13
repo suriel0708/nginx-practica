@@ -1,0 +1,11 @@
+# node artifacts (si no aplica, ignóralo)
+node_modules/
+dist/
+
+# docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
